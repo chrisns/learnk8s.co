@@ -1,4 +1,4 @@
-FROM nginx@sha256:de707b1306d43065f013aa76e07e2730dc380dd813e45cfd4d36a3cd54fc195d
+FROM nginx@sha256:fcc9c3ed2bead1478188a20f03ce67b022d01c2958cb5f3ddf99e92960a88c04
 COPY ./nginx.conf /etc/nginx/nginx.conf
 COPY ./learnk8s-logo.svg /usr/share/nginx/html/learnk8s-logo.svg
 COPY ./cursor-normal.svg /usr/share/nginx/html/cursor-normal.svg
